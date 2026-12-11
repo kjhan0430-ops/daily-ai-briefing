@@ -1,229 +1,229 @@
 {
-  "briefingDate": "2026년 12월 09일 (수)",
-  "briefingDateShort": "2026.12.09",
-  "generatedAt": "2026-12-09 08:54 KST",
+  "briefingDate": "2026년 12월 11일 (금)",
+  "briefingDateShort": "2026.12.11",
+  "generatedAt": "2026-12-11 09:02 KST",
   "domesticCount": 8,
   "globalCount": 6,
   "domesticItems": [
     {
-      "id": "dom_20261209_1",
-      "title": "퇴근 2시간 앞당길 제미나이 꿀기능 10가지 (ft. 태스크, 노트북, 딥리서치)",
-      "originalTitle": "퇴근 2시간 앞당길 제미나이 꿀기능 10가지 (ft. 태스크, 노트북, 딥리서치)",
-      "channel": "원카AI Wonka",
-      "channelUrl": "https://www.youtube.com/results?search_query=%EC%9B%90%EC%B9%B4AI%20Wonka",
-      "duration": "약 29:41",
+      "id": "dom_20261211_1",
+      "title": "클로드 AI 에이전트 만드는 가장 쉽고 빠른 방법 | 업무 자동화 기초 사용법",
+      "originalTitle": "클로드 AI 에이전트 만드는 가장 쉽고 빠른 방법 | 업무 자동화 기초 사용법",
+      "channel": "딸깍 사장 - AI 업무 자동화 마스터",
+      "channelUrl": "https://www.youtube.com/results?search_query=%EB%94%B8%EA%B9%8D%20%EC%82%AC%EC%9E%A5%20-%20AI%20%EC%97%85%EB%AC%B4%20%EC%9E%90%EB%8F%99%ED%99%94%20%EB%A7%88%EC%8A%A4%ED%84%B0",
+      "duration": "약 5:03",
+      "publishedAt": "5일 전",
+      "briefingDate": "2026.12.11",
+      "updatedAt": "12월 11일 브리핑 · 5일 전",
+      "tags": [
+        "AI에이전트",
+        "업무자동화",
+        "실무"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=mP0WxAmvoc0",
+      "summaryPoints": [
+        "'딸깍 사장 - AI 업무 자동화 마스터' 채널에서 업로드한 최신 AI 실무·트렌드 분석 영상",
+        "핵심 요약: 어디까지 AI에게 맡겨도 될지 막막하다면 → https://bytl.link/LvGwR 에이전트는 목표만 주면 단계를 스스로 정하고, 직접 하고, 확인 ...",
+        "실무 적용: 영상 본문과 고정 댓글의 프롬프트·템플릿 링크를 확인하여 업무 자동화에 즉시 테스트해 보세요."
+      ],
+      "details": "[2026.12.11 자 브리핑 수집] 딸깍 사장 - AI 업무 자동화 마스터 채널의 '클로드 AI 에이전트 만드는 가장 쉽고 빠른 방법 | 업무 자동화 기초 사용법' 영상입니다. (유튜브 업로드: 5일 전)"
+    },
+    {
+      "id": "dom_20261211_2",
+      "title": "메타 ‘뮤즈’ 상륙…‘모두의 AI’ 출시 앞두고 AI 에이전트 공세 | 이스라엘 네타냐후 실각…‘참모총장 출신’ 아이젠코트 연정 통과 | 권순우 삼프로TV 취재팀장 [뉴스3]",
+      "originalTitle": "메타 ‘뮤즈’ 상륙…‘모두의 AI’ 출시 앞두고 AI 에이전트 공세 | 이스라엘 네타냐후 실각…‘참모총장 출신’ 아이젠코트 연정 통과 | 권순우 삼프로TV 취재팀장 [뉴스3]",
+      "channel": "삼프로TV 3PROTV",
+      "channelUrl": "https://www.youtube.com/results?search_query=%EC%82%BC%ED%94%84%EB%A1%9CTV%203PROTV",
+      "duration": "약 36:47",
+      "publishedAt": "35분 전",
+      "briefingDate": "2026.12.11",
+      "updatedAt": "12월 11일 브리핑 · 35분 전",
+      "tags": [
+        "AI에이전트",
+        "업무자동화",
+        "실무"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=riCiqgDuBWI",
+      "summaryPoints": [
+        "'삼프로TV 3PROTV' 채널에서 업로드한 최신 AI 실무·트렌드 분석 영상",
+        "핵심 요약: 3PRO 두근두근 오늘의 핫딜! ❄️ 캘빈클라인 푸퍼 패딩 최초, 8만원대! https://web.rethinkmall.com/link/22158 최상품 ...",
+        "실무 적용: 영상 본문과 고정 댓글의 프롬프트·템플릿 링크를 확인하여 업무 자동화에 즉시 테스트해 보세요."
+      ],
+      "details": "[2026.12.11 자 브리핑 수집] 삼프로TV 3PROTV 채널의 '메타 ‘뮤즈’ 상륙…‘모두의 AI’ 출시 앞두고 AI 에이전트 공세 | 이스라엘 네타냐후 실각…‘참모총장 출신’ 아이젠코트 연정 통과 | 권순우 삼프로TV 취재팀장 [뉴스3]' 영상입니다. (유튜브 업로드: 35분 전)"
+    },
+    {
+      "id": "dom_20261211_3",
+      "title": "제미나이 태스크 사용법 | 왕초보도 오늘 바로 쓰는 AI 에이전트 100가지 무료 활용법",
+      "originalTitle": "제미나이 태스크 사용법 | 왕초보도 오늘 바로 쓰는 AI 에이전트 100가지 무료 활용법",
+      "channel": "cocojuan코코쥬안",
+      "channelUrl": "https://www.youtube.com/results?search_query=cocojuan%EC%BD%94%EC%BD%94%EC%A5%AC%EC%95%88",
+      "duration": "약 9:30",
+      "publishedAt": "1일 전",
+      "briefingDate": "2026.12.11",
+      "updatedAt": "12월 11일 브리핑 · 1일 전",
+      "tags": [
+        "AI에이전트",
+        "업무자동화",
+        "실무"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=NrIfGlKTMOk",
+      "summaryPoints": [
+        "'cocojuan코코쥬안' 채널에서 업로드한 최신 AI 실무·트렌드 분석 영상",
+        "핵심 요약: 본 영상은 구글 제미나이 태스크(Gemini Tasks) AI 에이전트 사용법과 실생활 활용법을 소개하는 교육용 영상입니다. 구글 제미나이 ...",
+        "실무 적용: 영상 본문과 고정 댓글의 프롬프트·템플릿 링크를 확인하여 업무 자동화에 즉시 테스트해 보세요."
+      ],
+      "details": "[2026.12.11 자 브리핑 수집] cocojuan코코쥬안 채널의 '제미나이 태스크 사용법 | 왕초보도 오늘 바로 쓰는 AI 에이전트 100가지 무료 활용법' 영상입니다. (유튜브 업로드: 1일 전)"
+    },
+    {
+      "id": "dom_20261211_4",
+      "title": "클로드코드 천재 엔지니어가 알려주는 미친 인사이트(feat. 애디 오스마니)",
+      "originalTitle": "클로드코드 천재 엔지니어가 알려주는 미친 인사이트(feat. 애디 오스마니)",
+      "channel": "AI 비밀무기 | 직장인 AI 실전 공략",
+      "channelUrl": "https://www.youtube.com/results?search_query=AI%20%EB%B9%84%EB%B0%80%EB%AC%B4%EA%B8%B0%20%7C%20%EC%A7%81%EC%9E%A5%EC%9D%B8%20AI%20%EC%8B%A4%EC%A0%84%20%EA%B3%B5%EB%9E%B5",
+      "duration": "약 14:38",
       "publishedAt": "2일 전",
-      "briefingDate": "2026.12.09",
-      "updatedAt": "12월 9일 브리핑 · 2일 전",
+      "briefingDate": "2026.12.11",
+      "updatedAt": "12월 11일 브리핑 · 2일 전",
       "tags": [
-        "제미나이",
-        "구글AI",
+        "클로드코드",
+        "AI코딩",
         "실무"
       ],
-      "videoUrl": "https://www.youtube.com/watch?v=ilGrfVNoogA",
+      "videoUrl": "https://www.youtube.com/watch?v=vXrTBF366WA",
       "summaryPoints": [
-        "'원카AI Wonka' 채널에서 업로드한 최신 AI 실무·트렌드 분석 영상",
-        "핵심 요약: 제미나이가 달라졌어요! 예전엔 유료에서만 되던 태스크가 이제 무료 계정에서도 됩니다. 경비 정산, 녹음 정리, 내 양식 그대로 PPT, ...",
+        "'AI 비밀무기 | 직장인 AI 실전 공략' 채널에서 업로드한 최신 AI 실무·트렌드 분석 영상",
+        "핵심 요약: 6일 만에 조회수 800만을 넘긴 글, 클로드코드 엔지니어 애디 오스마니의 \"Your Ambition is your Agent's Bottleneck(당신의 야망이 AI ...",
         "실무 적용: 영상 본문과 고정 댓글의 프롬프트·템플릿 링크를 확인하여 업무 자동화에 즉시 테스트해 보세요."
       ],
-      "details": "[2026.12.09 자 브리핑 수집] 원카AI Wonka 채널의 '퇴근 2시간 앞당길 제미나이 꿀기능 10가지 (ft. 태스크, 노트북, 딥리서치)' 영상입니다. (유튜브 업로드: 2일 전)"
+      "details": "[2026.12.11 자 브리핑 수집] AI 비밀무기 | 직장인 AI 실전 공략 채널의 '클로드코드 천재 엔지니어가 알려주는 미친 인사이트(feat. 애디 오스마니)' 영상입니다. (유튜브 업로드: 2일 전)"
     },
     {
-      "id": "dom_20261209_2",
-      "title": "제미나이 비서 태스크 한국 무료 개방 , 4가지 활용법,  내일 대신해주는 비서가 무료?",
-      "originalTitle": "제미나이 비서 태스크 한국 무료 개방 , 4가지 활용법,  내일 대신해주는 비서가 무료?",
-      "channel": "AI점프",
-      "channelUrl": "https://www.youtube.com/results?search_query=AI%EC%A0%90%ED%94%84",
-      "duration": "약 14:17",
-      "publishedAt": "5일 전",
-      "briefingDate": "2026.12.09",
-      "updatedAt": "12월 9일 브리핑 · 5일 전",
+      "id": "dom_20261211_5",
+      "title": "클로드·코덱스·제미나이 한 팀으로 굴리는 법 (feat. T3 Code)",
+      "originalTitle": "클로드·코덱스·제미나이 한 팀으로 굴리는 법 (feat. T3 Code)",
+      "channel": "허드 AI",
+      "channelUrl": "https://www.youtube.com/results?search_query=%ED%97%88%EB%93%9C%20AI",
+      "duration": "약 13:31",
+      "publishedAt": "2일 전",
+      "briefingDate": "2026.12.11",
+      "updatedAt": "12월 11일 브리핑 · 2일 전",
       "tags": [
-        "제미나이",
-        "구글AI",
+        "클로드코드",
+        "AI코딩",
         "실무"
       ],
-      "videoUrl": "https://www.youtube.com/watch?v=-tvufc7zyhs",
+      "videoUrl": "https://www.youtube.com/watch?v=DIOWx683NdU",
       "summaryPoints": [
-        "'AI점프' 채널에서 업로드한 최신 AI 실무·트렌드 분석 영상",
-        "핵심 요약: 구글 제미나이 새 버전이 한국에서도 무료로 풀렸습니다. 최신 모델 제미나이 4는 물론, 유료였던 '태스크' 기능까지 전부 무료예요.",
+        "'허드 AI' 채널에서 업로드한 최신 AI 실무·트렌드 분석 영상",
+        "핵심 요약: 영상에서 소개한 오케스트레이션 5가지 방식·프롬프트·codex-research 스킬 전문: https://hyunseob.me/orchestration GPT(코덱스), ...",
         "실무 적용: 영상 본문과 고정 댓글의 프롬프트·템플릿 링크를 확인하여 업무 자동화에 즉시 테스트해 보세요."
       ],
-      "details": "[2026.12.09 자 브리핑 수집] AI점프 채널의 '제미나이 비서 태스크 한국 무료 개방 , 4가지 활용법,  내일 대신해주는 비서가 무료?' 영상입니다. (유튜브 업로드: 5일 전)"
+      "details": "[2026.12.11 자 브리핑 수집] 허드 AI 채널의 '클로드·코덱스·제미나이 한 팀으로 굴리는 법 (feat. T3 Code)' 영상입니다. (유튜브 업로드: 2일 전)"
     },
     {
-      "id": "dom_20261209_3",
-      "title": "[직장인 칼퇴 치트키] 구글 제미나이 스킬 기능 완벽 활용법",
-      "originalTitle": "[직장인 칼퇴 치트키] 구글 제미나이 스킬 기능 완벽 활용법",
-      "channel": "기자 김연지",
-      "channelUrl": "https://www.youtube.com/results?search_query=%EA%B8%B0%EC%9E%90%20%EA%B9%80%EC%97%B0%EC%A7%80",
-      "duration": "약 12:07",
-      "publishedAt": "1일 전",
-      "briefingDate": "2026.12.09",
-      "updatedAt": "12월 9일 브리핑 · 1일 전",
-      "tags": [
-        "제미나이",
-        "구글AI",
-        "실무"
-      ],
-      "videoUrl": "https://www.youtube.com/watch?v=3uJdHWWeUIk",
-      "summaryPoints": [
-        "'기자 김연지' 채널에서 업로드한 최신 AI 실무·트렌드 분석 영상",
-        "핵심 요약: 화면 그대로 따라 하는 '제미나이 스킬 가이드' 받기 https://docurise.io/kyj-bibl/d/gemini-skill-form AI에게 보고서를 맡길 때마다 ...",
-        "실무 적용: 영상 본문과 고정 댓글의 프롬프트·템플릿 링크를 확인하여 업무 자동화에 즉시 테스트해 보세요."
-      ],
-      "details": "[2026.12.09 자 브리핑 수집] 기자 김연지 채널의 '[직장인 칼퇴 치트키] 구글 제미나이 스킬 기능 완벽 활용법' 영상입니다. (유튜브 업로드: 1일 전)"
-    },
-    {
-      "id": "dom_20261209_4",
-      "title": "챗GPT 업무자동화, 저는 이렇게 일합니다! 음성비서부터 네이버 블로그 자동작성까지 #온라인창업",
-      "originalTitle": "챗GPT 업무자동화, 저는 이렇게 일합니다! 음성비서부터 네이버 블로그 자동작성까지 #온라인창업",
-      "channel": "정든팜 온라인창업",
-      "channelUrl": "https://www.youtube.com/results?search_query=%EC%A0%95%EB%93%A0%ED%8C%9C%20%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%B0%BD%EC%97%85",
+      "id": "dom_20261211_6",
+      "title": "죽어도 안되던 자동화, 이 프로그램 하나로 해결했습니다. 어사이드 브라우저 클로드코드",
+      "originalTitle": "죽어도 안되던 자동화, 이 프로그램 하나로 해결했습니다. 어사이드 브라우저 클로드코드",
+      "channel": "사업가를 위한 AI활용법, 똑사장",
+      "channelUrl": "https://www.youtube.com/results?search_query=%EC%82%AC%EC%97%85%EA%B0%80%EB%A5%BC%20%EC%9C%84%ED%95%9C%20AI%ED%99%9C%EC%9A%A9%EB%B2%95%2C%20%EB%98%91%EC%82%AC%EC%9E%A5",
       "duration": "약 15:49",
-      "publishedAt": "4일 전",
-      "briefingDate": "2026.12.09",
-      "updatedAt": "12월 9일 브리핑 · 4일 전",
-      "tags": [
-        "챗GPT",
-        "업무자동화",
-        "프롬프트"
-      ],
-      "videoUrl": "https://www.youtube.com/watch?v=1EF5WZI5fvY",
-      "summaryPoints": [
-        "'정든팜 온라인창업' 채널에서 업로드한 최신 AI 실무·트렌드 분석 영상",
-        "핵심 요약: 챗GPT를 사용하고 계신가요? 아니면 가입은 해놓고 무엇을 질문해야 할지 몰라 제대로 활용하지 못하고 계신가요? 저는 챗GPT ...",
-        "실무 적용: 영상 본문과 고정 댓글의 프롬프트·템플릿 링크를 확인하여 업무 자동화에 즉시 테스트해 보세요."
-      ],
-      "details": "[2026.12.09 자 브리핑 수집] 정든팜 온라인창업 채널의 '챗GPT 업무자동화, 저는 이렇게 일합니다! 음성비서부터 네이버 블로그 자동작성까지 #온라인창업' 영상입니다. (유튜브 업로드: 4일 전)"
-    },
-    {
-      "id": "dom_20261209_5",
-      "title": "챗GPT(ChatGPT) 최신 활용법 완벽 가이드 | 12가지 실습, 이 영상 하나로 끝냅니다 (실습 자료 무료 다운·26년 12월 최신)",
-      "originalTitle": "챗GPT(ChatGPT) 최신 활용법 완벽 가이드 | 12가지 실습, 이 영상 하나로 끝냅니다 (실습 자료 무료 다운·26년 12월 최신)",
-      "channel": "김용성 교수의 AI 클래스",
-      "channelUrl": "https://www.youtube.com/results?search_query=%EA%B9%80%EC%9A%A9%EC%84%B1%20%EA%B5%90%EC%88%98%EC%9D%98%20AI%20%ED%81%B4%EB%9E%98%EC%8A%A4",
-      "duration": "약 25:49",
-      "publishedAt": "5일 전",
-      "briefingDate": "2026.12.09",
-      "updatedAt": "12월 9일 브리핑 · 5일 전",
-      "tags": [
-        "챗GPT",
-        "업무자동화",
-        "프롬프트"
-      ],
-      "videoUrl": "https://www.youtube.com/watch?v=hpQx7yRPXss",
-      "summaryPoints": [
-        "'김용성 교수의 AI 클래스' 채널에서 업로드한 최신 AI 실무·트렌드 분석 영상",
-        "핵심 요약: \"챗GPT요? 질문하고, 답 받고, 복사해서 붙여넣죠.\" 혹시 아직도 이렇게만 쓰고 계신가요? 그렇다면 챗GPT 기능의 절반도 못 쓰고 ...",
-        "실무 적용: 영상 본문과 고정 댓글의 프롬프트·템플릿 링크를 확인하여 업무 자동화에 즉시 테스트해 보세요."
-      ],
-      "details": "[2026.12.09 자 브리핑 수집] 김용성 교수의 AI 클래스 채널의 '챗GPT(ChatGPT) 최신 활용법 완벽 가이드 | 12가지 실습, 이 영상 하나로 끝냅니다 (실습 자료 무료 다운·26년 12월 최신)' 영상입니다. (유튜브 업로드: 5일 전)"
-    },
-    {
-      "id": "dom_20261209_6",
-      "title": "클로드 하나로 챗GPT와 제미나이까지! 퇴근시간을 앞당기는 AI 업무자동화 (무료 프롬프트 제공)",
-      "originalTitle": "클로드 하나로 챗GPT와 제미나이까지! 퇴근시간을 앞당기는 AI 업무자동화 (무료 프롬프트 제공)",
-      "channel": "해피AI | 이진규",
-      "channelUrl": "https://www.youtube.com/results?search_query=%ED%95%B4%ED%94%BCAI%20%7C%20%EC%9D%B4%EC%A7%84%EA%B7%9C",
-      "duration": "약 10:25",
-      "publishedAt": "18시간 전",
-      "briefingDate": "2026.12.09",
-      "updatedAt": "12월 9일 브리핑 · 18시간 전",
-      "tags": [
-        "챗GPT",
-        "업무자동화",
-        "프롬프트"
-      ],
-      "videoUrl": "https://www.youtube.com/watch?v=NkLovpcTYqI",
-      "summaryPoints": [
-        "'해피AI | 이진규' 채널에서 업로드한 최신 AI 실무·트렌드 분석 영상",
-        "핵심 요약: 클로드 #ClaudeCode #AI업무자동화 컴퓨터에 쌓인 사진과 파일을 아직도 하나씩 확인하고 정리하고 계신가요? 여행 사진부터 ...",
-        "실무 적용: 영상 본문과 고정 댓글의 프롬프트·템플릿 링크를 확인하여 업무 자동화에 즉시 테스트해 보세요."
-      ],
-      "details": "[2026.12.09 자 브리핑 수집] 해피AI | 이진규 채널의 '클로드 하나로 챗GPT와 제미나이까지! 퇴근시간을 앞당기는 AI 업무자동화 (무료 프롬프트 제공)' 영상입니다. (유튜브 업로드: 18시간 전)"
-    },
-    {
-      "id": "dom_20261209_7",
-      "title": "급여·전표 입력까지 AI가? 세무사사무소 실무 바꾼 바이브코딩 2일 집중 교육 총정리",
-      "originalTitle": "급여·전표 입력까지 AI가? 세무사사무소 실무 바꾼 바이브코딩 2일 집중 교육 총정리",
-      "channel": "코딩하는 세무사",
-      "channelUrl": "https://www.youtube.com/results?search_query=%EC%BD%94%EB%94%A9%ED%95%98%EB%8A%94%20%EC%84%B8%EB%AC%B4%EC%82%AC",
-      "duration": "약 10:12",
       "publishedAt": "3일 전",
-      "briefingDate": "2026.12.09",
-      "updatedAt": "12월 9일 브리핑 · 3일 전",
+      "briefingDate": "2026.12.11",
+      "updatedAt": "12월 11일 브리핑 · 3일 전",
       "tags": [
-        "바이브코딩",
-        "웹빌드",
-        "에이전트"
+        "클로드코드",
+        "AI코딩",
+        "실무"
       ],
-      "videoUrl": "https://www.youtube.com/watch?v=ufQD7k9CSKM",
+      "videoUrl": "https://www.youtube.com/watch?v=XvUOhC3ThLc",
       "summaryPoints": [
-        "'코딩하는 세무사' 채널에서 업로드한 최신 AI 실무·트렌드 분석 영상",
-        "핵심 요약: 중부지방세무사회에서 열린 이틀 18시간(09:00~18:00) AI 실무 집중 교육이 오픈 10분 만에 매진되고 2·3차까지 추가 개설될 만큼 ...",
+        "'사업가를 위한 AI활용법, 똑사장' 채널에서 업로드한 최신 AI 실무·트렌드 분석 영상",
+        "핵심 요약: 클로드랑 어사이드(Aside)로 자동화한다길래 직접 해봤어요. 프로그램 하나 내려받고 원하는 작업 말하면 끝나서, 솔직히 황당했어요.",
         "실무 적용: 영상 본문과 고정 댓글의 프롬프트·템플릿 링크를 확인하여 업무 자동화에 즉시 테스트해 보세요."
       ],
-      "details": "[2026.12.09 자 브리핑 수집] 코딩하는 세무사 채널의 '급여·전표 입력까지 AI가? 세무사사무소 실무 바꾼 바이브코딩 2일 집중 교육 총정리' 영상입니다. (유튜브 업로드: 3일 전)"
+      "details": "[2026.12.11 자 브리핑 수집] 사업가를 위한 AI활용법, 똑사장 채널의 '죽어도 안되던 자동화, 이 프로그램 하나로 해결했습니다. 어사이드 브라우저 클로드코드' 영상입니다. (유튜브 업로드: 3일 전)"
     },
     {
-      "id": "dom_20261209_8",
-      "title": "말해봐, AI가 다 해줄게. 말하는 순간 시작되는 바이브 코딩",
-      "originalTitle": "말해봐, AI가 다 해줄게. 말하는 순간 시작되는 바이브 코딩",
-      "channel": "교양동스쿨",
-      "channelUrl": "https://www.youtube.com/results?search_query=%EA%B5%90%EC%96%91%EB%8F%99%EC%8A%A4%EC%BF%A8",
-      "duration": "약 25:40",
-      "publishedAt": "1일 전",
-      "briefingDate": "2026.12.09",
-      "updatedAt": "12월 9일 브리핑 · 1일 전",
+      "id": "dom_20261211_7",
+      "title": "야근이 사라지는 제미나이 4 핵심기능 6가지 실전 활용법  (무료 프롬프트 공유) | Gemini 4 Neon, 제미나이 태스크",
+      "originalTitle": "야근이 사라지는 제미나이 4 핵심기능 6가지 실전 활용법  (무료 프롬프트 공유) | Gemini 4 Neon, 제미나이 태스크",
+      "channel": "에이커, 돈이되는 AI와 이커머스",
+      "channelUrl": "https://www.youtube.com/results?search_query=%EC%97%90%EC%9D%B4%EC%BB%A4%2C%20%EB%8F%88%EC%9D%B4%EB%90%98%EB%8A%94%20AI%EC%99%80%20%EC%9D%B4%EC%BB%A4%EB%A8%B8%EC%8A%A4",
+      "duration": "약 14:07",
+      "publishedAt": "5일 전",
+      "briefingDate": "2026.12.11",
+      "updatedAt": "12월 11일 브리핑 · 5일 전",
       "tags": [
-        "바이브코딩",
-        "웹빌드",
-        "에이전트"
+        "제미나이",
+        "구글AI",
+        "실무"
       ],
-      "videoUrl": "https://www.youtube.com/watch?v=JYJ611jmK_U",
+      "videoUrl": "https://www.youtube.com/watch?v=1xZbgyh54qk",
       "summaryPoints": [
-        "'교양동스쿨' 채널에서 업로드한 최신 AI 실무·트렌드 분석 영상",
-        "핵심 요약: 교양동스쿨 : https://www.gydong.com #AI바이브코딩, #바이브코딩입문, #바이브코딩실무, #바이브코딩강의, #AI코딩강의 본 과정은 ...",
+        "'에이커, 돈이되는 AI와 이커머스' 채널에서 업로드한 최신 AI 실무·트렌드 분석 영상",
+        "핵심 요약: 제미나이 #제미나이활용 #gemini #ai활용법 #ai초보 ⬇️ 요즘 일잘러들은 PPT 이렇게 만듭니다⬇️ https://youtu.be/byShnblO4Oc ...",
         "실무 적용: 영상 본문과 고정 댓글의 프롬프트·템플릿 링크를 확인하여 업무 자동화에 즉시 테스트해 보세요."
       ],
-      "details": "[2026.12.09 자 브리핑 수집] 교양동스쿨 채널의 '말해봐, AI가 다 해줄게. 말하는 순간 시작되는 바이브 코딩' 영상입니다. (유튜브 업로드: 1일 전)"
+      "details": "[2026.12.11 자 브리핑 수집] 에이커, 돈이되는 AI와 이커머스 채널의 '야근이 사라지는 제미나이 4 핵심기능 6가지 실전 활용법  (무료 프롬프트 공유) | Gemini 4 Neon, 제미나이 태스크' 영상입니다. (유튜브 업로드: 5일 전)"
+    },
+    {
+      "id": "dom_20261211_8",
+      "title": "AI 3개 따로 쓰지 마세요! 클로드·챗GPT·제미나이 한 곳에서 쓰는 방법 | AI 에이전트 활용법",
+      "originalTitle": "AI 3개 따로 쓰지 마세요! 클로드·챗GPT·제미나이 한 곳에서 쓰는 방법 | AI 에이전트 활용법",
+      "channel": "홍아린 AI",
+      "channelUrl": "https://www.youtube.com/results?search_query=%ED%99%8D%EC%95%84%EB%A6%B0%20AI",
+      "duration": "약 9:24",
+      "publishedAt": "6일 전",
+      "briefingDate": "2026.12.11",
+      "updatedAt": "12월 11일 브리핑 · 6일 전",
+      "tags": [
+        "제미나이",
+        "구글AI",
+        "실무"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=4fA8EE1FlIM",
+      "summaryPoints": [
+        "'홍아린 AI' 채널에서 업로드한 최신 AI 실무·트렌드 분석 영상",
+        "핵심 요약: AI 세 개, 아직도 따로따로 쓰고 계세요? 클로드 창 하나에 챗GPT랑 제미나이를 연결했습니다. 한 줄만 시켰는데 분석, 기획, 썸네일, ...",
+        "실무 적용: 영상 본문과 고정 댓글의 프롬프트·템플릿 링크를 확인하여 업무 자동화에 즉시 테스트해 보세요."
+      ],
+      "details": "[2026.12.11 자 브리핑 수집] 홍아린 AI 채널의 'AI 3개 따로 쓰지 마세요! 클로드·챗GPT·제미나이 한 곳에서 쓰는 방법 | AI 에이전트 활용법' 영상입니다. (유튜브 업로드: 6일 전)"
     }
   ],
   "globalItems": [
     {
-      "id": "glob_20261209_1",
-      "title": "Claude Code를 사용하여 연중무휴 AI 에이전트를 구축하는 방법(Claude AI 에이전트 튜토리얼)",
-      "originalTitle": "How to Build 24/7 AI Agent with Claude Code (Claude AI Agents Tutorial)",
-      "channel": "AI Master",
-      "channelUrl": "https://www.youtube.com/results?search_query=AI%20Master",
-      "duration": "약 17:54",
-      "publishedAt": "6d ago",
-      "briefingDate": "2026.12.09",
-      "updatedAt": "12월 9일 브리핑 · 6d ago",
+      "id": "glob_20261211_1",
+      "title": "AI 에이전트에 안정적인 시스템이 필요한 이유: 내결함성 및 복구",
+      "originalTitle": "Why AI Agents Need Reliable Systems: Fault Tolerance & Recovery",
+      "channel": "IBM Technology",
+      "channelUrl": "https://www.youtube.com/results?search_query=IBM%20Technology",
+      "duration": "약 5:37",
+      "publishedAt": "12h ago",
+      "briefingDate": "2026.12.11",
+      "updatedAt": "12월 11일 브리핑 · 12h ago",
       "tags": [
         "AI에이전트",
         "글로벌",
         "워크플로"
       ],
-      "videoUrl": "https://www.youtube.com/watch?v=f_n8uwLBtms",
+      "videoUrl": "https://www.youtube.com/watch?v=FjtrS3hzXh0",
       "summaryPoints": [
-        "글로벌 채널 'AI Master'의 최신 AI 트렌드 영상 (원제: How to Build 24/7 AI Agent with Claude Code (Claude AI Agents Tutorial))",
-        "핵심 내용: 자피어가 후원합니다! Zapier MCP는 사용자의 수준을 높여 앱에 직접 연결하여 작업 흐름을 자동화합니다. 다음으로 구축을 시작하세요...",
+        "글로벌 채널 'IBM Technology'의 최신 AI 트렌드 영상 (원제: Why AI Agents Need Reliable Systems: Fault Tolerance & Recovery)",
+        "핵심 내용: ... 에이전트 오류에 대한 내결함성 01:22 – 중단된 AI 에이전트 워크플로 복구 01:53 – AI 에이전트 워크로드 격리 및 ...",
         "실무 팁: 유튜브 자막 자동번역(한국어) 기능을 켜고 시청하시면 핵심 프롬프트와 화면 구성을 바로 적용할 수 있습니다."
       ],
-      "details": "[2026.12.09 자 브리핑 수집] AI Master 채널의 'Claude Code를 사용하여 연중무휴 AI 에이전트를 구축하는 방법(Claude AI 에이전트 튜토리얼)' 영상입니다. (유튜브 업로드: 6d ago)"
+      "details": "[2026.12.11 자 브리핑 수집] IBM Technology 채널의 'AI 에이전트에 안정적인 시스템이 필요한 이유: 내결함성 및 복구' 영상입니다. (유튜브 업로드: 12h ago)"
     },
     {
-      "id": "glob_20261209_2",
+      "id": "glob_20261211_2",
       "title": "11분만 투자하면 마침내 AI 에이전트와 기술을 이해하게 될 것입니다.",
       "originalTitle": "Give Me 11 Minutes, You'll Finally Understand AI Agents & Skills",
       "channel": "Grace Leung",
       "channelUrl": "https://www.youtube.com/results?search_query=Grace%20Leung",
       "duration": "약 11:31",
-      "publishedAt": "4d ago",
-      "briefingDate": "2026.12.09",
-      "updatedAt": "12월 9일 브리핑 · 4d ago",
+      "publishedAt": "6d ago",
+      "briefingDate": "2026.12.11",
+      "updatedAt": "12월 11일 브리핑 · 6d ago",
       "tags": [
         "AI에이전트",
         "글로벌",
@@ -232,102 +232,102 @@
       "videoUrl": "https://www.youtube.com/watch?v=Pbn-i8GBU2E",
       "summaryPoints": [
         "글로벌 채널 'Grace Leung'의 최신 AI 트렌드 영상 (원제: Give Me 11 Minutes, You'll Finally Understand AI Agents & Skills)",
-        "핵심 내용: 이번 영상에서는 AI 에이전트와 스킬이 무엇인지, 어떻게 함께 작동하는지, 각각이 언제 필요한지 설명합니다. 당신은 방법을 배울 것입니다 ...",
+        "핵심 내용: 이 영상에서는 AI 에이전트와 스킬이 무엇인지, 어떻게 함께 작동하는지, 각각이 언제 필요한지 설명합니다. 당신은 방법을 배울 것입니다 ...",
         "실무 팁: 유튜브 자막 자동번역(한국어) 기능을 켜고 시청하시면 핵심 프롬프트와 화면 구성을 바로 적용할 수 있습니다."
       ],
-      "details": "[2026.12.09 자 브리핑 수집] Grace Leung 채널의 '11분만 투자하면 마침내 AI 에이전트와 기술을 이해하게 될 것입니다.' 영상입니다. (유튜브 업로드: 4d ago)"
+      "details": "[2026.12.11 자 브리핑 수집] Grace Leung 채널의 '11분만 투자하면 마침내 AI 에이전트와 기술을 이해하게 될 것입니다.' 영상입니다. (유튜브 업로드: 6d ago)"
     },
     {
-      "id": "glob_20261209_3",
-      "title": "초보자를 위한 AI 에이전트 – 아키텍처부터 실제 영업 및 리드 강화 에이전트까지",
-      "originalTitle": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
-      "channel": "freeCodeCamp.org and Beau Carnes",
-      "channelUrl": "https://www.youtube.com/results?search_query=freeCodeCamp.org%20and%20Beau%20Carnes",
-      "duration": "약 43:04",
-      "publishedAt": "5d ago",
-      "briefingDate": "2026.12.09",
-      "updatedAt": "12월 9일 브리핑 · 5d ago",
+      "id": "glob_20261211_3",
+      "title": "처음부터 Agentic AI 배우기 | AI 에이전트 풀 코스 2026 | 인텔리파트",
+      "originalTitle": "Learn Agentic AI from Scratch | AI Agents Full Course 2026 | Intellipaat",
+      "channel": "Intellipaat",
+      "channelUrl": "https://www.youtube.com/results?search_query=Intellipaat",
+      "duration": "약 9:49:18",
+      "publishedAt": "9h ago",
+      "briefingDate": "2026.12.11",
+      "updatedAt": "12월 11일 브리핑 · 9h ago",
       "tags": [
         "AI에이전트",
         "글로벌",
         "워크플로"
       ],
-      "videoUrl": "https://www.youtube.com/watch?v=5tigibIvyFo",
+      "videoUrl": "https://www.youtube.com/watch?v=1hnIPYZ8FGs",
       "summaryPoints": [
-        "글로벌 채널 'freeCodeCamp.org and Beau Carnes'의 최신 AI 트렌드 영상 (원제: AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent)",
-        "핵심 내용: ... 그리고 Python에서 스크래핑 - 19:57 n8n에서 에이전트 워크플로 구축 - 22:29 1단계: Google Sheets 트리거 - 23:20 2단계: AI 에이전트 ...",
+        "글로벌 채널 'Intellipaat'의 최신 AI 트렌드 영상 (원제: Learn Agentic AI from Scratch | AI Agents Full Course 2026 | Intellipaat)",
+        "핵심 내용: Agentic AI 과정 등록: https://intellipaat.com/agentic-ai-sy 무료 마스터클래스 예약: ...",
         "실무 팁: 유튜브 자막 자동번역(한국어) 기능을 켜고 시청하시면 핵심 프롬프트와 화면 구성을 바로 적용할 수 있습니다."
       ],
-      "details": "[2026.12.09 자 브리핑 수집] freeCodeCamp.org and Beau Carnes 채널의 '초보자를 위한 AI 에이전트 – 아키텍처부터 실제 영업 및 리드 강화 에이전트까지' 영상입니다. (유튜브 업로드: 5d ago)"
+      "details": "[2026.12.11 자 브리핑 수집] Intellipaat 채널의 '처음부터 Agentic AI 배우기 | AI 에이전트 풀 코스 2026 | 인텔리파트' 영상입니다. (유튜브 업로드: 9h ago)"
     },
     {
-      "id": "glob_20261209_4",
-      "title": "클로드 코드에 대해 당신이 아는 모든 것은 시대에 뒤떨어졌습니다",
-      "originalTitle": "Everything You Know About Claude Code Is OUTDATED",
-      "channel": "Maddy Zhang",
-      "channelUrl": "https://www.youtube.com/results?search_query=Maddy%20Zhang",
-      "duration": "약 11:45",
-      "publishedAt": "2d ago",
-      "briefingDate": "2026.12.09",
-      "updatedAt": "12월 9일 브리핑 · 2d ago",
-      "tags": [
-        "클로드코드",
-        "앤트로픽",
-        "에이전트"
-      ],
-      "videoUrl": "https://www.youtube.com/watch?v=O7DN7V65F4k",
-      "summaryPoints": [
-        "글로벌 채널 'Maddy Zhang'의 최신 AI 트렌드 영상 (원제: Everything You Know About Claude Code Is OUTDATED)",
-        "핵심 내용: 배우게 될 내용은 다음과 같습니다. ✓ Claude Code 워크플로가 기존 프롬프트를 넘어 발전한 이유 ✓ 데스크탑 사용 방법 ...",
-        "실무 팁: 유튜브 자막 자동번역(한국어) 기능을 켜고 시청하시면 핵심 프롬프트와 화면 구성을 바로 적용할 수 있습니다."
-      ],
-      "details": "[2026.12.09 자 브리핑 수집] Maddy Zhang 채널의 '클로드 코드에 대해 당신이 아는 모든 것은 시대에 뒤떨어졌습니다' 영상입니다. (유튜브 업로드: 2d ago)"
-    },
-    {
-      "id": "glob_20261209_5",
-      "title": "Claude를 3D 천재로 만드는 비밀 작업 흐름",
-      "originalTitle": "The Secret Workflow That Makes Claude a 3D Genius",
-      "channel": "Chase AI",
-      "channelUrl": "https://www.youtube.com/results?search_query=Chase%20AI",
-      "duration": "약 15:07",
+      "id": "glob_20261211_4",
+      "title": "17분 만에 Google Workspace Studio 마스터하기(초보자부터 프로까지)",
+      "originalTitle": "Master Google Workspace Studio in 17 minutes (Beginner to Pro)",
+      "channel": "Penolopie",
+      "channelUrl": "https://www.youtube.com/results?search_query=Penolopie",
+      "duration": "약 17:42",
       "publishedAt": "4d ago",
-      "briefingDate": "2026.12.09",
-      "updatedAt": "12월 9일 브리핑 · 4d ago",
+      "briefingDate": "2026.12.11",
+      "updatedAt": "12월 11일 브리핑 · 4d ago",
       "tags": [
-        "클로드코드",
-        "앤트로픽",
-        "에이전트"
+        "구글AI",
+        "제미나이",
+        "멀티모달"
       ],
-      "videoUrl": "https://www.youtube.com/watch?v=H5YzNSF2j0U",
+      "videoUrl": "https://www.youtube.com/watch?v=PoFFekCqUCA",
       "summaryPoints": [
-        "글로벌 채널 'Chase AI'의 최신 AI 트렌드 영상 (원제: The Secret Workflow That Makes Claude a 3D Genius)",
-        "핵심 내용: 70% 할인 Higgsfield: https://higgsfield.ai/ab/rlxmts ⚡Master Claude 코드: https://chaseai.io/plus 무료 커뮤니티: ...",
+        "글로벌 채널 'Penolopie'의 최신 AI 트렌드 영상 (원제: Master Google Workspace Studio in 17 minutes (Beginner to Pro))",
+        "핵심 내용: 무료 AI 에이전트 PDF 가이드: https://clickhubspot.com/a0db33 초보자부터 ...까지 Google Workspace Studio를 사용하는 방법을 보여줍니다.",
         "실무 팁: 유튜브 자막 자동번역(한국어) 기능을 켜고 시청하시면 핵심 프롬프트와 화면 구성을 바로 적용할 수 있습니다."
       ],
-      "details": "[2026.12.09 자 브리핑 수집] Chase AI 채널의 'Claude를 3D 천재로 만드는 비밀 작업 흐름' 영상입니다. (유튜브 업로드: 4d ago)"
+      "details": "[2026.12.11 자 브리핑 수집] Penolopie 채널의 '17분 만에 Google Workspace Studio 마스터하기(초보자부터 프로까지)' 영상입니다. (유튜브 업로드: 4d ago)"
     },
     {
-      "id": "glob_20261209_6",
-      "title": "Claude Code를 사용하여 첫 번째 AI 에이전트 구축 및 워크플로를 쉽게 자동화 | 탭 47",
-      "originalTitle": "Build Your First AI Agent with Claude Code & Automate Your Workflows Easily | Tab 47",
-      "channel": "Tab 47 by upGrad and upGrad",
-      "channelUrl": "https://www.youtube.com/results?search_query=Tab%2047%20by%20upGrad%20and%20upGrad",
-      "duration": "약 11:55",
-      "publishedAt": "3d ago",
-      "briefingDate": "2026.12.09",
-      "updatedAt": "12월 9일 브리핑 · 3d ago",
+      "id": "glob_20261211_5",
+      "title": "Gemini 4 Live는 무료입니다: 5가지 실시간 AI 워크플로(2026)",
+      "originalTitle": "Gemini 4 Live Is FREE: 5 Real-Time AI Workflows (2026)",
+      "channel": "Manosh MindLab",
+      "channelUrl": "https://www.youtube.com/results?search_query=Manosh%20MindLab",
+      "duration": "약 8:57",
+      "publishedAt": "4d ago",
+      "briefingDate": "2026.12.11",
+      "updatedAt": "12월 11일 브리핑 · 4d ago",
       "tags": [
-        "클로드코드",
-        "앤트로픽",
-        "에이전트"
+        "구글AI",
+        "제미나이",
+        "멀티모달"
       ],
-      "videoUrl": "https://www.youtube.com/watch?v=rHJqYDs1U3E",
+      "videoUrl": "https://www.youtube.com/watch?v=tCphp4bADws",
       "summaryPoints": [
-        "글로벌 채널 'Tab 47 by upGrad and upGrad'의 최신 AI 트렌드 영상 (원제: Build Your First AI Agent with Claude Code & Automate Your Workflows Easily | Tab 47)",
-        "핵심 내용: Python을 처음부터 마스터하세요: https://www.upgradrise.com/ytcourses/python-programming-course 첫 번째 AI 에이전트를 구축하세요...",
+        "글로벌 채널 'Manosh MindLab'의 최신 AI 트렌드 영상 (원제: Gemini 4 Live Is FREE: 5 Real-Time AI Workflows (2026))",
+        "핵심 내용: 모든 문장이 끝날 때마다 어색한 침묵 속에서 기다리게 만드는 음성 AI 비서에 지치셨나요? 2026년 12월 2일 구글은 ...",
         "실무 팁: 유튜브 자막 자동번역(한국어) 기능을 켜고 시청하시면 핵심 프롬프트와 화면 구성을 바로 적용할 수 있습니다."
       ],
-      "details": "[2026.12.09 자 브리핑 수집] Tab 47 by upGrad and upGrad 채널의 'Claude Code를 사용하여 첫 번째 AI 에이전트 구축 및 워크플로를 쉽게 자동화 | 탭 47' 영상입니다. (유튜브 업로드: 3d ago)"
+      "details": "[2026.12.11 자 브리핑 수집] Manosh MindLab 채널의 'Gemini 4 Live는 무료입니다: 5가지 실시간 AI 워크플로(2026)' 영상입니다. (유튜브 업로드: 4d ago)"
+    },
+    {
+      "id": "glob_20261211_6",
+      "title": "Gemini를 건설에 활용하는 방법",
+      "originalTitle": "How to use Gemini for Construction",
+      "channel": "Tim Fairley",
+      "channelUrl": "https://www.youtube.com/results?search_query=Tim%20Fairley",
+      "duration": "약 34:40",
+      "publishedAt": "1d ago",
+      "briefingDate": "2026.12.11",
+      "updatedAt": "12월 11일 브리핑 · 1d ago",
+      "tags": [
+        "구글AI",
+        "제미나이",
+        "멀티모달"
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=TXzf6vIdEl8",
+      "summaryPoints": [
+        "글로벌 채널 'Tim Fairley'의 최신 AI 트렌드 영상 (원제: How to use Gemini for Construction)",
+        "핵심 내용: 비즈니스에 AI를 구현하기 위한 단계별 로드맵(사전 구축된 100개 이상의 워크플로 및 지원 포함): ...",
+        "실무 팁: 유튜브 자막 자동번역(한국어) 기능을 켜고 시청하시면 핵심 프롬프트와 화면 구성을 바로 적용할 수 있습니다."
+      ],
+      "details": "[2026.12.11 자 브리핑 수집] Tim Fairley 채널의 'Gemini를 건설에 활용하는 방법' 영상입니다. (유튜브 업로드: 1d ago)"
     }
   ]
 }
